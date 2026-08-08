@@ -4,202 +4,506 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Curious Logic LLC</title>
-  <meta name="description" content="Privacy policy of Curious Logic LLC for Mogul Rising, Curious Logic Studio, and curiouslogicstudio.com. Last updated May 6, 2026.">
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Privacy policy of Curious Logic LLC (d/b/a Curious Logic Studio) covering curiouslogicstudio.com and all apps: RepPulse, Mogul Rising, CrossNiche, and featured concept/teaser projects. Last updated August 8, 2026.">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0f14" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script>
-    (function () {
-      try {
-        var k = 'cls-theme';
-        var t = localStorage.getItem(k);
-        var dark = false;
-        if (t === 'dark') dark = true;
-        else if (t === 'light') dark = false;
-        else dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (dark) document.documentElement.classList.add('dark');
-      } catch (e) { /* ignore */ }
-    })();
-  </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = { darkMode: 'class' };
-  </script>
   <style>
-    html { background-color: #f8fafc; color: #0f172a; }
-    html.dark { background-color: #020617; color: #f1f5f9; }
-    .theme-btn.theme-btn-active {
-      background-color: #fff;
-      color: #0f766e;
-      box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --link: #0d9488;
+      --link-hover: #0f766e;
+      --accent-bg: #f1f5f9;
+      --code-bg: #e2e8f0;
+      --radius: 10px;
+      --max: 800px;
     }
-    html.dark .theme-btn.theme-btn-active {
-      background-color: #475569;
-      color: #fff;
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0f14;
+        --surface: #12161e;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --link: #2dd4bf;
+        --link-hover: #5eead4;
+        --accent-bg: #151a22;
+        --code-bg: #1e293b;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    @media (min-width: 640px) {
+      .wrap { padding: 2.5rem 1.75rem 5rem; }
+    }
+
+    .top-nav {
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+    }
+
+    .eyebrow {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+    }
+
+    .subtitle {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .meta {
+      margin: 0 0 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .trade {
+      margin: 0 0 1.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      margin: 0 0 2.5rem;
+    }
+
+    .toc h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+      border: none;
+      padding: 0;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .toc li { margin: 0.4rem 0; }
+
+    .toc .hint {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .portfolio {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .portfolio ul {
+      margin: 0.5rem 0 0;
+      padding-left: 1.15rem;
+    }
+
+    .portfolio li { margin: 0.45rem 0; }
+
+    section {
+      margin: 0 0 2.25rem;
+      padding-top: 0.35rem;
+      border-top: 1px solid var(--border);
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 1.75rem 0 0.85rem;
+      scroll-margin-top: 1rem;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 650;
+      margin: 1.35rem 0 0.6rem;
+      scroll-margin-top: 1rem;
+    }
+
+    h4 {
+      font-size: 0.95rem;
+      font-weight: 650;
+      margin: 1.1rem 0 0.45rem;
+    }
+
+    p { margin: 0 0 0.9rem; }
+
+    ul, ol {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    li { margin: 0.35rem 0; }
+
+    .callout {
+      background: var(--accent-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--link);
+      background: color-mix(in srgb, var(--link) 12%, transparent);
+      border-radius: 999px;
+      padding: 0.2rem 0.55rem;
+      margin-bottom: 0.5rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--code-bg);
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+
+    .contact-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+      margin: 0.75rem 0 1rem;
+    }
+
+    .contact-block p { margin: 0.25rem 0; }
+
+    footer.page-foot {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer.page-foot .updated {
+      font-weight: 650;
+      color: var(--text);
+      margin-top: 0.75rem;
     }
   </style>
 </head>
-<body class="min-h-dvh bg-slate-50 px-4 py-12 text-slate-700 antialiased dark:bg-slate-950 dark:text-slate-300 sm:px-6">
-  <div class="mx-auto flex max-w-2xl flex-wrap items-start justify-between gap-4">
-    <a href="index.html" class="text-sm text-teal-600 hover:underline dark:text-teal-400">← Back to home</a>
-    <div class="flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-100/90 p-0.5 dark:border-slate-700 dark:bg-slate-800/90" role="group" aria-label="Color theme">
-      <button type="button" data-theme-set="light" title="Light theme" aria-pressed="false" class="theme-btn rounded-md p-2 text-slate-600 transition hover:bg-white hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-white">
-        <span class="sr-only">Light</span>
-        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg>
-      </button>
-      <button type="button" data-theme-set="dark" title="Dark theme" aria-pressed="false" class="theme-btn rounded-md p-2 text-slate-600 transition hover:bg-white hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-white">
-        <span class="sr-only">Dark</span>
-        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg>
-      </button>
-      <button type="button" data-theme-set="system" title="System theme" aria-pressed="false" class="theme-btn rounded-md p-2 text-slate-600 transition hover:bg-white hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-white">
-        <span class="sr-only">System</span>
-        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" /></svg>
-      </button>
+<body>
+  <div class="wrap">
+    <div class="top-nav">
+      <a href="index.html">← Back to home</a>
     </div>
+
+    <header>
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Curious Logic LLC d/b/a Curious Logic Studio</p>
+      <p class="meta">Last updated: August 8, 2026</p>
+      <p class="trade">Curious Logic Studio is a trade name of Curious Logic LLC. Curious Logic Studio and curiouslogicstudio.com are trademarks of Curious Logic LLC.</p>
+    </header>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>Jump to section</h2>
+      <ol>
+        <li><a href="#scope">1. Studio scope &amp; portfolio</a></li>
+        <li>
+          <a href="#fitness">2A. Fitness &amp; watchOS</a>
+          <span class="hint">RepPulse · CoreMotion · HealthKit</span>
+        </li>
+        <li>
+          <a href="#connected">2B. Connected apps, tools &amp; gaming</a>
+          <span class="hint">Mogul Rising · CrossNiche · Sign in · Ads · COPPA</span>
+        </li>
+        <li>
+          <a href="#beta">2C. Pre-release, beta &amp; teasers</a>
+          <span class="hint">Waitlists · TestFlight · Google Play Beta</span>
+        </li>
+        <li><a href="#purchases">3. In-app purchases &amp; subscriptions</a></li>
+        <li><a href="#legal">4. Legal practices</a></li>
+        <li><a href="#deletion">5. Account &amp; data deletion</a></li>
+        <li><a href="#contact">6. Contact us</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="scope" aria-labelledby="scope-heading">
+        <h2 id="scope-heading">1. Studio scope &amp; application portfolio</h2>
+        <p>
+          <strong>Curious Logic LLC</strong> (“we,” “us,” or “our”), doing business as <strong>Curious Logic Studio</strong>, operates
+          <a href="https://curiouslogicstudio.com">curiouslogicstudio.com</a> (the “Site”) and publishes software under our studio umbrella.
+        </p>
+        <p>
+          This Privacy Policy covers the Site and <strong>all current, in-flight, beta, and upcoming applications</strong> published by Curious Logic LLC, including:
+        </p>
+        <div class="portfolio">
+          <ul>
+            <li><strong>RepPulse</strong> — Motion Rep Counter &amp; Gym Tracker</li>
+            <li><strong>Mogul Rising</strong> — Strategic Card Logic Game</li>
+            <li><strong>CrossNiche</strong> — Specialized Niche Crossword &amp; Trivia Game</li>
+            <li><strong>Featured Concept &amp; Teaser Apps</strong> — Pre-release projects showcased on curiouslogicstudio.com</li>
+          </ul>
+        </div>
+        <p>
+          Product-specific subsections below apply only where that product uses the named features (sensors, HealthKit, sign-in, ads, waitlists, purchases, or beta channels).
+          By using the Site or any of our apps, you agree to the practices described here.
+        </p>
+        <p>
+          Privacy contact:
+          <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a>.
+        </p>
+      </section>
+
+      <section id="disclosures" aria-labelledby="disclosures-heading">
+        <h2 id="disclosures-heading">2. App-specific privacy disclosures</h2>
+        <p>
+          These sections are organized so App Store and Google Play reviewers can verify compliance quickly.
+        </p>
+
+        <article id="fitness" aria-labelledby="fitness-heading">
+          <p class="badge">Section 2A · Fitness &amp; watchOS</p>
+          <h3 id="fitness-heading">Fitness &amp; watchOS applications (RepPulse)</h3>
+          <p>
+            Applies to <strong>RepPulse</strong> and similar Apple Watch / iOS fitness utilities we publish.
+          </p>
+
+          <h4>Motion &amp; sensor data (CoreMotion)</h4>
+          <p>
+            Accelerometer and gyroscope motion data is processed <strong>100% locally on the Apple Watch</strong> to count reps and related movement in real time.
+            That sensor stream is used for on-device computation only. It is <strong>never stored by Curious Logic LLC as a remote profile</strong> and is <strong>never transmitted off-device</strong> by us for analytics, advertising, or resale.
+          </p>
+
+          <h4>Apple HealthKit</h4>
+          <div class="callout">
+            <strong>HealthKit compliance.</strong> Health data such as workout sessions and active calories is read from and/or written to HealthKit <strong>solely for app functionality</strong> you choose to enable.
+            HealthKit data is <strong>NEVER sold</strong>, <strong>NEVER shared with data brokers</strong>, and <strong>NEVER used for advertising or marketing</strong>.
+          </div>
+          <p>
+            Access is limited to the HealthKit categories the app requests and you authorize in iOS / watchOS settings. You can revoke access at any time in system Settings; the app will stop using HealthKit as required by Apple.
+          </p>
+        </article>
+
+        <article id="connected" aria-labelledby="connected-heading">
+          <p class="badge">Section 2B · Connected apps &amp; games</p>
+          <h3 id="connected-heading">Connected apps, developer tools &amp; gaming</h3>
+          <p>
+            Applies to <strong>Mogul Rising</strong>, <strong>CrossNiche</strong>, and other gaming or concept apps that may include authentication, advertising, analytics, or synced preferences.
+          </p>
+
+          <h4>Sign in with Apple &amp; OAuth</h4>
+          <p>
+            Where an app offers <strong>Sign in with Apple</strong> or other OAuth / platform sign-in, we collect only <strong>minimal account identifiers</strong> needed to manage account state and synced preferences—typically a stable user identifier and, if you choose to share it, an email address.
+          </p>
+          <p>
+            We do not use Sign in with Apple credentials for advertising. You may <strong>delete your account and associated server-side data</strong> at any time via in-app controls where available, or by emailing
+            <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a>
+            (see Section 5).
+          </p>
+
+          <h4>Advertising &amp; analytics (Google AdMob / networks)</h4>
+          <p>
+            Apps that show ads or collect diagnostics may use <strong>Google AdMob</strong> or similar third-party networks and analytics tools.
+            Those providers may process technical data—such as IP address, device model or identifiers, and crash / diagnostic logs—for ad serving, measurement, analytics, and fraud protection.
+            Their practices are also governed by their own privacy policies (for Google, see Google’s
+            <a href="https://policies.google.com/privacy">Privacy Policy</a> and
+            <a href="https://policies.google.com/technologies/ads">Advertising technologies</a>).
+            Where we publish an <code>app-ads.txt</code> file on the Site, it identifies authorized digital sellers for our inventory.
+          </p>
+
+          <h4>COPPA / age-gating (default-to-safety)</h4>
+          <p>
+            For apps with ad integration (including Mogul Rising), we use age-gating and a <strong>default-to-safety</strong> rule:
+            unverified users and users treated as children under COPPA (generally under 13 in the United States) receive <strong>non-personalized, family-friendly</strong> ads, with personalized tracking via <strong>IDFA</strong> / <strong>AAID</strong> disabled.
+            Where applicable, we configure the Google Mobile Ads SDK with child-directed / under-age-of-consent treatment (including options such as <code>tagForChildDirectedTreatment</code> and <code>tagForUnderAgeOfConsent</code>) as documented for our builds.
+          </p>
+          <p>
+            We do not knowingly collect personal information from children under 13 without appropriate parental consent.
+            If you believe we have collected such information in error, contact
+            <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a>.
+          </p>
+
+          <h4>Tracking controls</h4>
+          <p>
+            On iOS, apps that request tracking follow Apple’s <strong>App Tracking Transparency (ATT)</strong> framework.
+            Manage permissions under <strong>Settings → Privacy &amp; Security → Tracking</strong>.
+            On Android, reset or limit the Advertising ID and interest-based ads in Google / Privacy settings (labels vary by device).
+          </p>
+        </article>
+
+        <article id="beta" aria-labelledby="beta-heading">
+          <p class="badge">Section 2C · Pre-release &amp; teasers</p>
+          <h3 id="beta-heading">Pre-release, beta &amp; teaser applications</h3>
+          <p>
+            Applies to <strong>TestFlight</strong> builds, <strong>Google Play Beta</strong> programs, website teasers, and featured concept apps showcased on curiouslogicstudio.com.
+          </p>
+
+          <h4>Waitlists &amp; launch notices</h4>
+          <p>
+            If you submit an email address for a waitlist, early access list, or product update signup on the Site, we use that address <strong>strictly for developer communication and app launch notices</strong> related to the project you signed up for.
+            We do not sell waitlist emails or use them for unrelated third-party advertising.
+            You can request removal from a waitlist by emailing
+            <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a>.
+          </p>
+
+          <h4>Beta diagnostics &amp; feedback</h4>
+          <p>
+            If you join a TestFlight, Google Play Beta, or similar pre-release program, we may receive crash logs, diagnostic reports, and voluntary feedback you submit through those channels or in-app reporting tools.
+            We use that information to improve stability and product quality. Beta builds remain subject to this Privacy Policy and any additional terms shown in the beta invitation.
+          </p>
+        </article>
+      </section>
+
+      <section id="purchases" aria-labelledby="purchases-heading">
+        <h2 id="purchases-heading">3. Universal in-app purchases &amp; subscriptions</h2>
+        <p>
+          Applies to any Curious Logic LLC app that offers purchases, tip jars, or subscriptions via
+          <strong>StoreKit 2</strong> (Apple) and/or <strong>Google Play Billing</strong> (Google).
+        </p>
+        <p>
+          All purchases, tips, and subscriptions are processed <strong>directly and securely by Apple or Google</strong>.
+          <strong>Curious Logic LLC does not collect or store credit card details</strong> or other payment instrument numbers.
+          Payment instruments, receipts, and billing disputes are handled under Apple’s or Google’s terms and your account with those platforms.
+        </p>
+      </section>
+
+      <section id="legal" aria-labelledby="legal-heading">
+        <h2 id="legal-heading">4. Legal practices</h2>
+
+        <h3>Website logs</h3>
+        <p>
+          You do not need an account to browse the Site. We may collect limited technical information from standard server logs (for example browser type, approximate region, and request metadata) to operate, secure, and improve the Site and to comply with law.
+        </p>
+
+        <h3>No sale of personal information or HealthKit data</h3>
+        <div class="callout">
+          <strong>Curious Logic LLC does not sell personal information</strong> and does <strong>not sell HealthKit data</strong> to third parties.
+          We do not share HealthKit data with data brokers, and we do not use HealthKit data for advertising or marketing.
+        </div>
+
+        <h3>Data residency &amp; global processing</h3>
+        <p>
+          Curious Logic LLC is based in the United States and primarily processes data within that jurisdiction.
+          When we use global third-party infrastructure (for example Google AdMob or platform cloud services), some technical metadata or hashed identifiers may be processed in other jurisdictions where those providers operate, under their Data Processing Agreements / Amendments (DPA) and recognized transfer mechanisms such as Standard Contractual Clauses.
+        </p>
+      </section>
+
+      <section id="deletion" aria-labelledby="deletion-heading">
+        <h2 id="deletion-heading">5. Account &amp; data deletion</h2>
+        <p>
+          Depending on where you live, you may have rights to access, correct, or delete certain personal information under applicable privacy law. Practical options:
+        </p>
+        <ul>
+          <li>
+            <strong>On-device / local data:</strong> Uninstall the app or clear app storage (subject to any platform cloud backups you control, such as iCloud or Google backup).
+          </li>
+          <li>
+            <strong>Health &amp; motion:</strong> Revoke HealthKit or motion permissions in iOS / watchOS Settings.
+          </li>
+          <li>
+            <strong>Tracking &amp; ads:</strong> Use ATT / Privacy settings on iOS or Advertising ID / ads settings on Android (Section 2B).
+          </li>
+          <li>
+            <strong>Waitlist removal or full account / server-side deletion:</strong> Email
+            <a href="mailto:hello@curiouslogicstudio.com?subject=Account%20%26%20Data%20Deletion%20Request">hello@curiouslogicstudio.com</a>
+            with the subject “Account &amp; Data Deletion Request,” the app or project name (for example RepPulse, Mogul Rising, CrossNiche, or a teaser waitlist), and any account identifier you used. We will process verified requests in line with applicable law and platform requirements.
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">6. Contact us</h2>
+        <div class="contact-block">
+          <p><strong>Curious Logic LLC</strong></p>
+          <p>d/b/a Curious Logic Studio</p>
+          <p>Email: <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a></p>
+          <p>Web: <a href="https://curiouslogicstudio.com">curiouslogicstudio.com</a></p>
+        </div>
+        <p>
+          For privacy questions about the Site, RepPulse, Mogul Rising, CrossNiche, featured concept teasers, or any other app we publish, use the email above. Selecting the address opens your device’s mail client.
+        </p>
+      </section>
+    </main>
+
+    <footer class="page-foot">
+      <p>
+        We may revise this policy as our products evolve. When we do, we will update the <strong>Last updated</strong> date below.
+        Continued use of our services after an update constitutes acceptance where the law permits. Nothing here limits rights you already have under applicable law.
+      </p>
+      <p class="updated">Last updated: August 8, 2026</p>
+    </footer>
   </div>
-  <main class="mx-auto mt-8 max-w-2xl">
-    <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-slate-500">legal</p>
-    <h1 class="mt-2 text-3xl font-semibold tracking-tight text-slate-900 dark:text-white">Privacy Policy</h1>
-    <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Curious Logic LLC &mdash; <strong class="font-medium text-slate-800 dark:text-slate-200">Mogul Rising</strong> &amp; <a href="https://curiouslogicstudio.com" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">curiouslogicstudio.com</a></p>
-    <p class="mt-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400">Curious Logic Studio is a trade name of Curious Logic LLC. Curious Logic Studio and curiouslogicstudio.com are trademarks of Curious Logic LLC.</p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">1. Introduction</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Curious Logic LLC</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) operates the <strong class="font-medium text-slate-900 dark:text-white">Mogul Rising</strong> mobile application. This policy explains how we collect, use, and safeguard information when you use our website at <a href="https://curiouslogicstudio.com" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">curiouslogicstudio.com</a> and when you play our mobile game. When you use these services, you agree to the practices described here.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      We may collect limited technical information when you browse the Site (for example, browser type and standard server logs) to operate and secure the site. If you email us, we use your message and contact details only to respond and to keep records as the law allows.
-    </p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">2. Data collection &amp; local storage</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">No user accounts.</strong> You do not need an account with us to play. Your game progress (including token balances and statistics) is stored on your device and may sync through your platform&rsquo;s cloud services&mdash;<strong class="font-medium text-slate-900 dark:text-white">iCloud</strong> on Apple devices or <strong class="font-medium text-slate-900 dark:text-white">Google Play</strong> backup and account features on Android&mdash;according to Apple&rsquo;s and Google&rsquo;s respective terms and your settings.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Minimal collection.</strong> We design Mogul Rising to collect as little personally identifiable information as reasonably possible; what we do collect is tied mainly to ads and platform defaults, as explained below.
-    </p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">3. Advertising &amp; age-gating logic</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      We use <strong class="font-medium text-slate-900 dark:text-white">Google AdMob</strong> to serve ads in Mogul Rising. For wider context on how Google processes ad-related data, see Google&rsquo;s <a href="https://policies.google.com/privacy" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">Advertising technologies</a>, and our Site&rsquo;s <code class="rounded bg-slate-200 px-1 py-0.5 font-mono text-[0.65rem] text-slate-800 dark:bg-slate-800 dark:text-slate-200">app-ads.txt</code> file for authorized digital sellers.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Age verification.</strong> We run an internal age check (which may incorporate platform-provided signals where available) before we decide which ad experience to serve.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Default-to-safety.</strong> If a player does not provide a birth year, or if our age-verification step does not return a reliable adult result, we treat that user as a child for ad and privacy purposes.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Child-directed treatment.</strong> For users we identify as children (or default as children under the rule above), we configure the Google Mobile Ads SDK to:
-    </p>
-    <ul class="mt-2 list-inside list-disc space-y-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:pl-2">
-      <li>avoid collecting the <strong class="font-medium text-slate-900 dark:text-white">IDFA</strong> (iOS) or <strong class="font-medium text-slate-900 dark:text-white">Advertising ID</strong> (Android) for ad personalization;</li>
-      <li>serve only <strong class="font-medium text-slate-900 dark:text-white">non-personalized, family-friendly</strong> advertisements;</li>
-      <li>apply requests consistent with Google&rsquo;s child-directed and under-age-of-consent settings, including SDK options such as <code class="whitespace-nowrap rounded bg-slate-200 px-1 py-0.5 font-mono text-[0.65rem] text-slate-800 dark:bg-slate-800 dark:text-slate-200">tagForChildDirectedTreatment</code> and <code class="whitespace-nowrap rounded bg-slate-200 px-1 py-0.5 font-mono text-[0.65rem] text-slate-800 dark:bg-slate-800 dark:text-slate-200">tagForUnderAgeOfConsent</code> as documented by Google for your build.</li>
-    </ul>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">4. Third-party data &amp; residency (2026 compliance)</h2>
-
-    <h3 class="mt-4 text-sm font-semibold tracking-tight text-slate-900 dark:text-white">4.1. AdMob SDK</h3>
-    <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      Google AdMob may collect technical data (such as IP address and device model) to measure ad delivery and prevent abuse. On Apple devices, the <strong class="font-medium text-slate-900 dark:text-white">IDFA</strong> may be used only when iOS privacy settings permit and when our age logic classifies the user as an adult; child-defaulted flows limit IDFA-related use as described above.
-    </p>
-
-    <h3 class="mt-6 text-sm font-semibold tracking-tight text-slate-900 dark:text-white">4.2. Data residency &amp; global processing</h3>
-    <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Curious Logic LLC</strong> is based in the United States and primarily processes data within that jurisdiction. However, because we use global third-party infrastructure such as <strong class="font-medium text-slate-900 dark:text-white">Google AdMob</strong>, some information (including hashed identifiers or technical metadata) may be processed in other jurisdictions where our service providers operate.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      All such cross-border processing is conducted in accordance with our service providers&rsquo; <strong class="font-medium text-slate-900 dark:text-white">Data Processing Amendments (DPA)</strong> and recognized international data transfer mechanisms (such as <strong class="font-medium text-slate-900 dark:text-white">Standard Contractual Clauses</strong>), ensuring a level of protection equivalent to United States federal and state privacy standards.
-    </p>
-
-    <h3 class="mt-6 text-sm font-semibold tracking-tight text-slate-900 dark:text-white">4.3. Data sovereignty &amp; sales</h3>
-    <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      We do <strong class="font-medium text-slate-900 dark:text-white">not sell</strong> your personal information. We do not use it for automated profiling intended to produce legal or similarly significant effects that would conflict with applicable consumer-privacy law.
-    </p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">5. Children&rsquo;s privacy (COPPA)</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      Mogul Rising is rated for ages <strong class="font-medium text-slate-900 dark:text-white">8+</strong>. We do not knowingly collect personal information from children under <strong class="font-medium text-slate-900 dark:text-white">13</strong> without appropriate parental consent. If we determine a user is under 13, or if age is unknown after our default-to-safety rules, <strong class="font-medium text-slate-900 dark:text-white">tracking is disabled by default</strong> for ad personalization as described in Section 3.
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      If you believe we have collected information from a child in error, please contact us at <a href="mailto:hello@curiouslogicstudio.com" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">hello@curiouslogicstudio.com</a>.
-    </p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">6. Your rights &amp; choices</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">iOS.</strong> You can manage app tracking preferences under <strong class="font-medium text-slate-900 dark:text-white">Settings &gt; Privacy &amp; Security &gt; Tracking</strong> and related Privacy &amp; Security controls (such as Apple Advertising).
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Opt-out &amp; access.</strong> Residents of jurisdictions with 2026-era consumer privacy laws may have rights to access, delete, or correct certain data we hold. Because we do not operate mandatory in-app accounts, most on-device game data can be removed by uninstalling Mogul Rising or clearing app storage on your device; email us if you need help with requests that involve our records or service providers.
-    </p>
-
-    <h2 class="mt-10 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">7. Contact us</h2>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong class="font-medium text-slate-900 dark:text-white">Curious Logic LLC</strong><br>
-      Email: <a href="mailto:hello@curiouslogicstudio.com" class="text-teal-600 underline-offset-2 hover:underline dark:text-teal-400">hello@curiouslogicstudio.com</a>
-    </p>
-
-    <p class="mt-10 border-t border-slate-200 pt-6 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
-      We may revise this policy; when we do, we will update the <strong class="font-medium text-slate-600 dark:text-slate-300">Last updated</strong> date at the end of this page. Continued use of our services after an update constitutes acceptance where the law permits. Nothing here limits rights you already have under applicable law.
-    </p>
-    <p class="mt-4 text-xs font-medium text-slate-600 dark:text-slate-400">Last updated: May 6, 2026</p>
-  </main>
-
-  <script>
-    (function () {
-      var STORAGE_KEY = 'cls-theme';
-      var root = document.documentElement;
-      var mq = window.matchMedia('(prefers-color-scheme: dark)');
-
-      function storedTheme() {
-        var v = localStorage.getItem(STORAGE_KEY);
-        if (v === 'light' || v === 'dark' || v === 'system') return v;
-        return 'system';
-      }
-
-      function resolvedDark(theme) {
-        if (theme === 'dark') return true;
-        if (theme === 'light') return false;
-        return mq.matches;
-      }
-
-      function setThemeColorMeta(dark) {
-        var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', dark ? '#020617' : '#f8fafc');
-      }
-
-      function applyTheme(theme) {
-        var dark = resolvedDark(theme);
-        root.classList.toggle('dark', dark);
-        setThemeColorMeta(dark);
-        document.querySelectorAll('[data-theme-set]').forEach(function (btn) {
-          var active = btn.getAttribute('data-theme-set') === theme;
-          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-          btn.classList.toggle('theme-btn-active', active);
-        });
-      }
-
-      function setTheme(theme) {
-        if (theme !== 'light' && theme !== 'dark' && theme !== 'system') return;
-        try {
-          localStorage.setItem(STORAGE_KEY, theme);
-        } catch (e) { /* ignore */ }
-        applyTheme(theme);
-      }
-
-      document.querySelectorAll('[data-theme-set]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          setTheme(btn.getAttribute('data-theme-set'));
-        });
-      });
-
-      mq.addEventListener('change', function () {
-        if (storedTheme() === 'system') applyTheme('system');
-      });
-
-      applyTheme(storedTheme());
-    })();
-  </script>
 </body>
 </html>
