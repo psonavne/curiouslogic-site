@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Curious Logic LLC</title>
-  <meta name="description" content="Privacy policy of Curious Logic LLC (d/b/a Curious Logic Studio) covering curiouslogicstudio.com and all apps: RepPulse, Deeds &amp; Districts, CrossNiche, Vaanika, and featured concept/teaser projects. Last updated December 17, 2026.">
+  <meta name="description" content="Privacy policy of Curious Logic LLC (d/b/a Curious Logic Studio) covering curiouslogicstudio.com and all apps: RepPulse, Deeds &amp; Districts, CrossNiche, Vaanika, and featured concept/teaser projects. Last updated December 22, 2026.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://curiouslogicstudio.com/privacy-policy">
   <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
@@ -295,8 +295,8 @@
           <span class="hint">CrossNiche beta · Waitlists · TestFlight · Google Play Beta</span>
         </li>
         <li>
-          <a href="#voice">2D. Voice utility applications</a>
-          <span class="hint">Vaanika · LiveKit · Ads · Credit packs · No account</span>
+          <a href="#voice">2D. Video calling applications</a>
+          <span class="hint">Vaanika · Camera &amp; mic · LiveKit · Live translation · Ads · No account</span>
         </li>
         <li><a href="#purchases">3. Universal in-app purchases &amp; subscriptions</a></li>
         <li><a href="#legal">4. Legal practices</a></li>
@@ -317,10 +317,10 @@
         </p>
         <div class="portfolio">
           <ul>
-            <li><strong>RepPulse</strong> — Motion Rep Counter &amp; Gym Tracker (Live · Apple Watch / iOS)</li>
+            <li><strong>RepPulse</strong> — Motion Rep Counter (Live on the <a href="https://apps.apple.com/app/reppulse-motion-rep-counter/id6795308584">App Store</a> · Apple Watch / iOS)</li>
             <li><strong>Deeds &amp; Districts</strong> — Strategic Card Logic Game (Beta / pre-release · iOS &amp; Android)</li>
             <li><strong>CrossNiche</strong> — Specialized Niche Crossword &amp; Trivia Game (Beta · TestFlight &amp; Google Play Beta)</li>
-            <li><strong>Vaanika</strong> — Cross-Platform Voice Utility (Coming soon · iOS App Store &amp; Google Play)</li>
+            <li><strong>Vaanika</strong> — English ↔ Marathi Family Video Caller with live translation (Google Play testing · coming to the App Store)</li>
             <li><strong>Featured Concept &amp; Teaser Apps</strong> — Pre-release projects showcased on curiouslogicstudio.com</li>
           </ul>
         </div>
@@ -347,7 +347,7 @@
           <p class="badge">Section 2A · Fitness &amp; watchOS</p>
           <h3 id="fitness-heading">Fitness &amp; watchOS applications (RepPulse)</h3>
           <p>
-            Applies to <strong>RepPulse</strong> (live on the App Store) and similar Apple Watch / iOS fitness utilities we publish.
+            Applies to <strong>RepPulse</strong> (live on the App Store) and similar Apple Watch / iOS fitness apps we publish.
             RepPulse does <strong>not require an account</strong> and does not send your workout or motion data to Curious Logic LLC servers.
           </p>
 
@@ -372,7 +372,7 @@
           <h3 id="connected-heading">Connected apps &amp; gaming</h3>
           <p>
             Applies to <strong>Deeds &amp; Districts</strong>, <strong>CrossNiche</strong>, and other gaming or concept apps that may include authentication, advertising, analytics, or synced preferences.
-            The advertising and tracking-control disclosures below also apply to <strong>Vaanika</strong>; its sign-in-free model and audio handling are covered in Section 2D.
+            The advertising and tracking-control disclosures below also apply to <strong>Vaanika</strong>; its guest join, camera and microphone use, and live call handling are covered in Section 2D.
           </p>
 
           <h4>Sign in with Apple &amp; OAuth</h4>
@@ -438,27 +438,32 @@
         </article>
 
         <article id="voice" aria-labelledby="voice-heading">
-          <p class="badge">Section 2D · Voice utilities</p>
-          <h3 id="voice-heading">Voice utility applications (Vaanika)</h3>
+          <p class="badge">Section 2D · Video calling</p>
+          <h3 id="voice-heading">Video calling applications (Vaanika)</h3>
           <p>
-            Applies to <strong>Vaanika</strong>, our cross-platform voice utility for <strong>iOS</strong> (Apple App Store) and <strong>Android</strong> (Google Play).
-            Vaanika is free to use, supported by ads, and offers optional in-app credit packs.
-            It uses a <strong>no-login guest model</strong>: there is <strong>no account system</strong> and <strong>no Curious Logic LLC backend database</strong> storing your profile, history, or audio.
+            Applies to <strong>Vaanika</strong>, our real-time English ↔ Marathi family video caller for <strong>Android</strong> (currently in Google Play testing) and <strong>iOS</strong> (coming to the App Store).
+            Vaanika is free to use and supported by ads. It has <strong>no in-app purchases</strong>.
           </p>
 
-          <h4>Real-time audio (LiveKit &amp; voice agent)</h4>
+          <h4>Guest join (no account)</h4>
+          <p>
+            You join a call with a <strong>name</strong> and a <strong>room code</strong>. There is <strong>no account, no login, and no password</strong>, and no Curious Logic LLC database storing a profile or call history for you.
+            To connect you to a call room, the app contacts our token service at <code>vaanika-api.curiouslogicstudio.com</code>.
+          </p>
+
+          <h4>Camera, microphone &amp; live translation (LiveKit)</h4>
           <div class="callout">
-            <strong>Ephemeral audio.</strong> With your microphone permission, audio is streamed in real time through <strong>LiveKit</strong> to a Python-based voice agent that processes it <strong>only for the duration of the session</strong> to deliver the feature you requested.
-            Curious Logic LLC does <strong>not persistently store audio on any server</strong>, and audio is not used for advertising.
-            All data is <strong>encrypted in transit</strong>.
+            <strong>Live call media.</strong> With your permission, Vaanika uses your <strong>camera and microphone</strong> for the video call. Live video and audio are transmitted through <strong>LiveKit</strong>, encrypted in transit.
+            During the live session, speech can be <strong>transcribed, translated, and played back as translated audio</strong>, with live captions shown in the call. This translation processing happens only while the call is in progress.
+            Curious Logic LLC <strong>does not record Vaanika calls</strong> and <strong>does not persistently store call audio</strong> on its servers. Call audio is not used for advertising.
           </div>
           <p>
-            You can revoke microphone access at any time in iOS Settings or Android app permissions; voice features will stop working until access is granted again.
+            You can revoke camera or microphone access at any time in iOS Settings or Android app permissions; video calling will not work until access is granted again.
           </p>
 
           <h4>Ads, identifiers &amp; diagnostics</h4>
           <p>
-            Vaanika shows ads through <strong>Google AdMob</strong> (the Google Mobile Ads SDK). Consistent with our Google Play <strong>Data Safety</strong> section and Apple <strong>App Privacy</strong> details, the SDK may collect or process:
+            Vaanika shows <strong>banner, rewarded, and interstitial ads</strong> through <strong>Google AdMob</strong> (the Google Mobile Ads SDK). Consistent with our Google Play <strong>Data Safety</strong> section and Apple <strong>App Privacy</strong> details, the SDK may collect or process:
           </p>
           <ul>
             <li><strong>Advertising and device identifiers</strong> (such as IDFA on iOS, where permitted via App Tracking Transparency, and the Android Advertising ID / AAID)</li>
@@ -468,14 +473,18 @@
           </ul>
           <p>
             This data is used for ad delivery and measurement, analytics, and <strong>fraud prevention and security</strong>.
-            Tracking controls in Section 2B apply. Vaanika is a general-audience utility and is not directed to children under 13.
+            On iOS, Vaanika may ask for <strong>App Tracking Transparency</strong> permission; if you decline, the IDFA is not used for tracking. On Android, the app uses the <strong>advertising ID</strong> for ads, which you can reset or delete in your device’s Google / Privacy settings.
+            See also the tracking controls in Section 2B. Vaanika is not directed to children under 13.
           </p>
 
-          <h4>Platform billing &amp; backup</h4>
+          <h4>Local preferences &amp; backup</h4>
           <p>
-            Optional credit packs are purchased through <strong>StoreKit</strong> on iOS and <strong>Google Play Billing</strong> on Android (see Section 3). Your credit balance and app preferences are stored <strong>locally on your device</strong>.
+            Vaanika saves your last <strong>name</strong>, <strong>room code</strong>, and <strong>language choice</strong> <strong>on your device only</strong>, so you don’t have to re-enter them. Because the app has no purchases, there is no credit balance or purchase history.
             On Android, <strong>Android Auto Backup</strong> may back up that local app data to your Google account under your device’s backup settings; on iOS, it may be included in your <strong>iCloud</strong> or device backup, if you have backups enabled.
-            Those backups are controlled by you and by Google or Apple—not by Curious Logic LLC.
+            Those backups are controlled by you and by Google or Apple—not by Curious Logic LLC. Uninstalling the app removes this local data from your device.
+          </p>
+          <p>
+            Questions: privacy <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a> · app support <a href="mailto:support@curiouslogicstudio.com">support@curiouslogicstudio.com</a>.
           </p>
         </article>
       </section>
@@ -483,8 +492,9 @@
       <section id="purchases" aria-labelledby="purchases-heading">
         <h2 id="purchases-heading">3. Universal in-app purchases &amp; subscriptions</h2>
         <p>
-          Applies to any Curious Logic LLC app that offers purchases, tip jars, consumable credit packs (such as Vaanika credits), or subscriptions via
+          Applies to any Curious Logic LLC app that offers purchases, tip jars, or subscriptions via
           <strong>StoreKit 2</strong> (Apple) and/or <strong>Google Play Billing</strong> (Google).
+          Vaanika does not offer in-app purchases.
         </p>
         <p>
           All purchases, tips, and subscriptions are processed <strong>directly and securely by Apple or Google</strong>.
@@ -501,10 +511,10 @@
           You do not need an account to browse the Site. We may collect limited technical information from standard server logs (for example browser type, approximate region, and request metadata) to operate, secure, and improve the Site and to comply with law.
         </p>
 
-        <h3>No sale of personal information, HealthKit data, or voice audio</h3>
+        <h3>No sale of personal information, HealthKit data, or call audio</h3>
         <div class="callout">
-          <strong>Curious Logic LLC does not sell personal information</strong>, and does <strong>not sell HealthKit data or voice audio</strong> to third parties. We do not retain Vaanika voice audio on our servers.
-          We do not share HealthKit data with data brokers, and we do not use HealthKit data or voice audio for advertising or marketing.
+          <strong>Curious Logic LLC does not sell personal information</strong>, and does <strong>not sell HealthKit data or call audio</strong> to third parties. We do not record Vaanika calls or store Vaanika call audio on our servers.
+          We do not share HealthKit data with data brokers, and we do not use HealthKit data or call audio for advertising or marketing.
         </div>
 
         <h3>Data residency &amp; global processing</h3>
@@ -527,7 +537,7 @@
             <strong>Health &amp; motion:</strong> Revoke HealthKit or motion permissions in iOS / watchOS Settings.
           </li>
           <li>
-            <strong>No-account apps (RepPulse, Vaanika):</strong> We hold no account or server-side profile for these apps, so uninstalling removes app data we control. Vaanika audio is never retained on our servers, so there is no stored audio to delete. To remove Vaanika’s local data from backups, delete the app’s backup in your Google account (Android Auto Backup) or iCloud / device backups (iOS). Revoke microphone access in system Settings at any time.
+            <strong>No-account apps (RepPulse, Vaanika):</strong> We hold no account or server-side profile for these apps, so uninstalling removes app data we control. Vaanika calls are not recorded and call audio is not stored on our servers, so there is no stored call to delete. Uninstalling Vaanika removes its saved name, room code, and language choice from your device; to remove that data from backups, delete the app’s backup in your Google account (Android Auto Backup) or iCloud / device backups (iOS). Revoke camera or microphone access in system Settings at any time.
           </li>
           <li>
             <strong>Tracking &amp; ads:</strong> Use ATT / Privacy settings on iOS or Advertising ID / ads settings on Android (Section 2B).
@@ -561,7 +571,7 @@
         We may revise this policy as our products evolve. When we do, we will update the <strong>Last updated</strong> date below.
         Continued use of our services after an update constitutes acceptance where the law permits. Nothing here limits rights you already have under applicable law.
       </p>
-      <p class="updated">Last updated: December 17, 2026</p>
+      <p class="updated">Last updated: December 22, 2026</p>
     </footer>
   </div>
 </body>
