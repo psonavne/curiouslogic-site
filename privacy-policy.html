@@ -283,8 +283,8 @@
         <li><a href="#scope">1. Studio scope &amp; application portfolio</a></li>
         <li><a href="#disclosures">2. App-specific privacy disclosures</a></li>
         <li>
-          <a href="#fitness">2A. Fitness &amp; watchOS applications</a>
-          <span class="hint">RepPulse · CoreMotion · HealthKit</span>
+          <a href="#reppulse">2A. RepPulse</a>
+          <span class="hint">Apple Watch live · iPhone TestFlight · CoreMotion · HealthKit · WatchConnectivity</span>
         </li>
         <li>
           <a href="#connected">2B. Connected apps &amp; gaming</a>
@@ -321,7 +321,7 @@
         </p>
         <div class="portfolio">
           <ul>
-            <li><strong>RepPulse</strong> — Motion Rep Counter (Live on the <a href="https://apps.apple.com/app/reppulse-motion-rep-counter/id6795308584">App Store</a> · Apple Watch / iOS)</li>
+            <li><strong>RepPulse</strong> — Motion Rep Counter (Apple Watch · <a href="https://apps.apple.com/app/reppulse-motion-rep-counter/id6795308584">live on the App Store</a> · iPhone companion in TestFlight)</li>
             <li><strong>Deeds &amp; Districts</strong> — Strategic Card Logic Game (iOS · TestFlight beta, App Store release pending · Android · <a href="https://play.google.com/store/apps/details?id=com.curiouslogic.deedsanddistricts">live on Google Play</a>)</li>
             <li><strong>CrossNiche</strong> — Specialized Niche Crossword &amp; Trivia Game (Beta · TestFlight &amp; Google Play Beta)</li>
             <li><strong>Vaanika</strong> — English ↔ Marathi Family Video Caller with live translation (Android on Google Play testing · iOS TestFlight beta · not on the App Store)</li>
@@ -347,27 +347,83 @@
           These sections are organized so App Store and Google Play reviewers can verify compliance quickly.
         </p>
 
-        <article id="fitness" aria-labelledby="fitness-heading">
-          <p class="badge">Section 2A · Fitness &amp; watchOS</p>
-          <h3 id="fitness-heading">Fitness &amp; watchOS applications (RepPulse)</h3>
+        <article id="reppulse" aria-labelledby="reppulse-heading">
+          <p class="badge">Section 2A · RepPulse</p>
+          <h3 id="reppulse-heading">RepPulse (Apple Watch and iPhone)</h3>
           <p>
-            Applies to <strong>RepPulse</strong> (live on the App Store) and similar Apple Watch / iOS fitness apps we publish.
-            RepPulse does <strong>not require an account</strong> and does not send your workout or motion data to Curious Logic LLC servers.
+            RepPulse is a motion rep counter. This section describes only this app.
+            The Apple Watch app is <strong>live on the App Store</strong>. The iPhone companion is in <strong>TestFlight</strong> and is not the current App Store release.
+            Curious Logic LLC does <strong>not</strong> operate a RepPulse server and does <strong>not</strong> keep account records for this app.
+            There is no sign-in, email request, or display name.
           </p>
 
-          <h4>Motion &amp; sensor data (CoreMotion)</h4>
+          <h4>No analytics or ads SDK</h4>
           <p>
-            Accelerometer and gyroscope motion data is processed <strong>100% locally on the Apple Watch</strong> to count reps and related movement in real time.
-            That sensor stream is used for on-device computation only. It is <strong>never stored by Curious Logic LLC as a remote profile</strong> and is <strong>never transmitted off-device</strong> by us for analytics, advertising, or resale.
+            Curious Logic LLC does <strong>not</strong> include an analytics SDK, crash-reporting SDK, or advertising SDK in RepPulse.
+            The app does not request App Tracking Transparency, camera, photo library, microphone, or location access.
+            There is no age gate and no child-directed advertising setting, because the app shows no ads.
+          </p>
+
+          <h4>Motion sensors</h4>
+          <p>
+            On Apple Watch, RepPulse uses accelerometer and gyroscope data to count reps.
+            The purpose string says: “RepPulse uses motion sensors (accelerometer &amp; gyroscope) to automatically detect exercise movements and count reps.”
+            Raw motion samples stay in memory for the current set or calibration recording and are discarded afterward.
+            They are not written to disk and are not sent to Curious Logic LLC.
+          </p>
+          <p>
+            Calibration, when you start it from the iPhone app, records five reps on the Watch and keeps only a derived feature vector.
+            That template is stored on the iPhone. Live rep counting in the current Watch build does not use the saved template.
           </p>
 
           <h4>Apple HealthKit</h4>
           <div class="callout">
-            <strong>HealthKit compliance.</strong> Health data such as workout sessions and active calories is read from and/or written to HealthKit <strong>solely for app functionality</strong> you choose to enable.
+            <strong>HealthKit compliance.</strong> Health data is read from and written to HealthKit <strong>solely for app functionality</strong> you choose to enable.
             HealthKit data is <strong>NEVER sold</strong>, <strong>NEVER shared with data brokers</strong>, and <strong>NEVER used for advertising or marketing</strong>.
           </div>
           <p>
-            Access is limited to the HealthKit categories the app requests and you authorize in iOS / watchOS settings. You can revoke access at any time in system Settings; the app will stop using HealthKit as required by Apple.
+            The Watch purpose strings say the app reads heart rate and workout metrics during active sets, and saves completed workouts, active calories, and duration to Health.
+            On Apple Watch, RepPulse can read heart rate, active energy, and workouts, and can save workouts and active energy when Health logging is on.
+            On iPhone, the companion requests Health access so it can launch the Watch app for a remote start.
+            You can turn Health logging off in Watch settings, or revoke Health access in system Settings.
+          </p>
+
+          <h4>Data stored on your devices</h4>
+          <p>
+            On Apple Watch, an in-progress workout is stored in the device Keychain and is not included in iCloud backup.
+            Watch preferences such as rest duration, Health logging, and visual theme stay in on-device settings.
+          </p>
+          <p>
+            On iPhone, the companion stores workout history on the device: sessions, sets, reps, duration, timestamps, peak acceleration, optional weight, custom exercises, milestones, and calibration templates.
+            Manual logs you enter on iPhone are stored the same way.
+            This local store is not synced to a Curious Logic LLC server.
+            If you use iCloud or a device backup, Apple may include that iPhone app data in the backup you control.
+          </p>
+
+          <h4>Watch and iPhone sync</h4>
+          <p>
+            When both apps are installed on a paired Watch and iPhone, they exchange data through Apple <strong>WatchConnectivity</strong>.
+            That can include the exercise catalog, custom exercises, a request to start a set or calibration, live rep counts, completed sets, workout summaries, and calibration templates.
+            Curious Logic LLC does not receive this traffic.
+            The Watch app can still run if the iPhone app is not installed.
+          </p>
+
+          <h4>Purchases and support mail</h4>
+          <p>
+            The iPhone app offers optional consumable tips through Apple StoreKit.
+            Apple processes the payment. Curious Logic LLC does not receive your card number.
+            The Watch app can open a support email if you tap Report an Issue; that message is sent only if you choose to send it.
+            There is no in-app social feed, chat, report, or block feature.
+          </p>
+
+          <h4>Deleting your data</h4>
+          <p>
+            RepPulse has no in-app delete control.
+            Uninstalling the Watch app removes its on-device workout state and preferences.
+            Uninstalling the iPhone app removes the local history, custom exercises, milestones, and calibration templates.
+            Workouts already saved to Apple Health stay in the Health app until you delete them there.
+            Backup copies, if any, are managed in iCloud or device backup settings.
+            Because we hold no RepPulse records on our servers, there is no server-side profile for us to delete.
           </p>
         </article>
 
@@ -681,7 +737,7 @@
             <strong>Health &amp; motion:</strong> Revoke HealthKit or motion permissions in iOS / watchOS Settings.
           </li>
           <li>
-            <strong>RepPulse:</strong> We hold no account or server-side profile for this app, so uninstalling removes app data we control.
+            <strong>RepPulse:</strong> There is no sign-in and we hold no RepPulse records on our servers. Uninstalling the Watch app removes its on-device workout state and preferences. Uninstalling the iPhone companion removes local history, custom exercises, milestones, and calibration templates. Workouts already saved to Apple Health stay in Health until you delete them there. Backup copies are managed in iCloud or device backup settings (Section 2A).
           </li>
           <li>
             <strong>Vaanika:</strong> There is no sign-in. Uninstalling removes the install ID and saved preferences from the device. Backup copies are managed in your Google account on Android or in iCloud / device backups on iOS. Calls are not recorded, and call audio, video, captions, and chat are not kept after the call. The token service does keep the install ID, minute balance, and call session records. Email <a href="mailto:hello@curiouslogicstudio.com">hello@curiouslogicstudio.com</a> to ask us to delete those records. Revoke camera or microphone access in system Settings at any time (Section 2D).
@@ -698,7 +754,7 @@
             <strong>Waitlist removal or full account / server-side deletion:</strong> Email
             <a href="mailto:hello@curiouslogicstudio.com?subject=Account%20%26%20Data%20Deletion%20Request">hello@curiouslogicstudio.com</a>
             (or <a href="mailto:support@curiouslogicstudio.com?subject=Account%20%26%20Data%20Deletion%20Request">support@curiouslogicstudio.com</a>)
-            with the subject “Account &amp; Data Deletion Request,” the app or project name (for example Deeds &amp; Districts, CrossNiche, Vaanika, RepPulse, or a teaser waitlist), and any account identifier you used. We will process verified requests in line with applicable law and platform requirements.
+            with the subject “Account &amp; Data Deletion Request,” the app or project name (for example Deeds &amp; Districts, CrossNiche, Vaanika, RepPulse, or a teaser waitlist), and any account identifier you used. For RepPulse there is no account identifier; uninstalling the apps removes the local data we can affect. We will process verified requests in line with applicable law and platform requirements.
           </li>
         </ul>
       </section>
