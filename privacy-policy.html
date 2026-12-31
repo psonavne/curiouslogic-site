@@ -288,15 +288,19 @@
         </li>
         <li>
           <a href="#connected">2B. Connected apps &amp; gaming</a>
-          <span class="hint">CrossNiche · Sign in · Ads · COPPA</span>
+          <span class="hint">Sign in · Ads · COPPA</span>
         </li>
         <li>
           <a href="#deeds">2B-1. Deeds &amp; Districts</a>
           <span class="hint">iOS &amp; Android · Profile · Backup · Ads · Deletion</span>
         </li>
         <li>
+          <a href="#crossniche">2B-2. CrossNiche</a>
+          <span class="hint">iOS · TestFlight · Sign in · iCloud · Ads · Purchases · Deletion</span>
+        </li>
+        <li>
           <a href="#beta">2C. Pre-release, beta &amp; teaser applications</a>
-          <span class="hint">CrossNiche beta · Waitlists · TestFlight · Google Play Beta</span>
+          <span class="hint">Waitlists · TestFlight · Google Play Beta</span>
         </li>
         <li>
           <a href="#voice">2D. Video calling applications</a>
@@ -323,7 +327,7 @@
           <ul>
             <li><strong>RepPulse</strong> — Motion Rep Counter (Apple Watch · <a href="https://apps.apple.com/app/reppulse-motion-rep-counter/id6795308584">live on the App Store</a> · iPhone companion in TestFlight)</li>
             <li><strong>Deeds &amp; Districts</strong> — Strategic Card Logic Game (iOS · TestFlight beta, App Store release pending · Android · <a href="https://play.google.com/store/apps/details?id=com.curiouslogic.deedsanddistricts">live on Google Play</a>)</li>
-            <li><strong>CrossNiche</strong> — Specialized Niche Crossword &amp; Trivia Game (Beta · TestFlight &amp; Google Play Beta)</li>
+            <li><strong>CrossNiche</strong> — Specialized Niche Crossword &amp; Trivia Game (iOS · TestFlight beta · not on the App Store · no Android release)</li>
             <li><strong>Vaanika</strong> — English ↔ Marathi Family Video Caller with live translation (Android on Google Play testing · iOS TestFlight beta · not on the App Store)</li>
             <li><strong>Featured Concept &amp; Teaser Apps</strong> — Pre-release projects showcased on curiouslogicstudio.com</li>
           </ul>
@@ -431,7 +435,7 @@
           <p class="badge">Section 2B · Connected apps &amp; gaming</p>
           <h3 id="connected-heading">Connected apps &amp; gaming</h3>
           <p>
-            Applies to <strong>CrossNiche</strong> and other gaming or concept apps that may include authentication, advertising, analytics, or synced preferences. <strong>Deeds &amp; Districts</strong> is covered separately in Section 2B-1. <strong>Vaanika</strong> is covered separately in Section 2D.
+            Applies to gaming or concept apps that may include authentication, advertising, analytics, or synced preferences. <strong>Deeds &amp; Districts</strong> is covered separately in Section 2B-1. <strong>CrossNiche</strong> is covered separately in Section 2B-2. <strong>Vaanika</strong> is covered separately in Section 2D.
           </p>
 
           <h4>Sign in with Apple &amp; OAuth</h4>
@@ -567,11 +571,99 @@
           </p>
         </article>
 
+        <article id="crossniche" aria-labelledby="crossniche-heading">
+          <p class="badge">Section 2B-2 · CrossNiche</p>
+          <h3 id="crossniche-heading">CrossNiche (iOS)</h3>
+          <p>
+            CrossNiche is a niche crossword game for <strong>iPhone and iPad</strong>. This section describes only this app.
+            The current release is an <strong>iOS TestFlight beta</strong>. It is <strong>not</strong> on the App Store, and there is <strong>no Android</strong> build or Google Play listing.
+            Curious Logic LLC does <strong>not</strong> operate a CrossNiche server and does <strong>not</strong> keep player records for this app.
+            Progress stays on the device unless you turn on optional Sign in with Apple sync, which writes to <strong>your private iCloud</strong> key-value storage.
+          </p>
+
+          <h4>Sign in with Apple (optional)</h4>
+          <p>
+            You can play as a guest. Sign in with Apple is optional and is used only to sync progress across your devices.
+            The app requests <strong>no name and no email address</strong> from Apple. It stores the Apple user identifier in the device Keychain so the session can be restored.
+            Curious Logic LLC does not receive that identifier. Apple sign-in is not used for advertising.
+          </p>
+
+          <h4>Profile name and photo</h4>
+          <p>
+            You may set a display name in the app. That name is stored on the device and, if you are signed in, synced with the iCloud progress copy.
+            You may also choose a profile photo with the system photo picker. The photo is downscaled and saved only on this device.
+            It is not uploaded to iCloud or to Curious Logic LLC. The app does not request camera, microphone, location, HealthKit, or motion access, and it does not show a photo-library permission prompt.
+          </p>
+
+          <h4>Data stored on your device</h4>
+          <p>
+            The app stores streak, best streak, last played date, Blocks balance, completed puzzle IDs, daily reward date, best solve times, perfect solves, mastery badge unlocks, rewarded-ad counts, display name, and the Apple user identifier when signed in.
+            In-progress and finished puzzle boards (entered letters, clues, hints used, and times) are stored on the device with SwiftData.
+            Purchase records used to credit Blocks only once, and to reverse a refund, are also stored on the device.
+            If you use iCloud Backup or a computer backup, Apple may include this local app data in a backup you control.
+          </p>
+
+          <h4>iCloud sync (optional, private)</h4>
+          <p>
+            When you are signed in, the app saves a progress snapshot to <strong>your private iCloud key-value storage</strong>, keyed by the Apple user identifier.
+            The snapshot includes Blocks and the time the balance last changed, streak, best streak, last played date, completed puzzle IDs, daily reward date, best times, perfect solve IDs, mastery unlocks, and display name with the time the name was changed.
+            Puzzle boards and the profile photo are not included.
+            Curious Logic LLC cannot read this iCloud data. It is not a public profile.
+          </p>
+
+          <h4>No analytics SDK; advertising (Google AdMob)</h4>
+          <p>
+            Curious Logic LLC does <strong>not</strong> include an analytics SDK or a crash-reporting SDK in CrossNiche.
+            The app shows optional <strong>rewarded</strong> ads through the <strong>Google Mobile Ads SDK</strong> (AdMob). Watching a rewarded ad can add Blocks, up to a daily limit.
+            The ads SDK may nevertheless collect or process the following, using the same terms as App Store privacy disclosures:
+          </p>
+          <ul>
+            <li><strong>Device ID</strong> (including the advertising identifier)</li>
+            <li><strong>Product Interaction</strong> (such as ad views and taps)</li>
+            <li><strong>Coarse Location</strong> (approximate location derived from IP address)</li>
+            <li><strong>Diagnostics</strong> (such as crash and performance data from the ads SDK)</li>
+            <li><strong>Advertising Data</strong> (such as ads shown and ad interactions)</li>
+          </ul>
+          <p>
+            Google uses this data to deliver and measure ads and to prevent fraud, under
+            <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and
+            <a href="https://policies.google.com/technologies/ads">Advertising technologies</a>.
+            The app does <strong>not</strong> present an App Tracking Transparency prompt, does not ask for age, and does not apply child-directed or under-age-of-consent ad settings.
+            Where we publish an <code>app-ads.txt</code> file on the Site, it identifies authorized digital sellers for our inventory.
+          </p>
+
+          <h4>Purchases and sharing</h4>
+          <p>
+            CrossNiche sells optional consumable Blocks packs through Apple StoreKit: 30, 100, 250, and 600 Blocks.
+            There are no subscriptions. Apple processes the payment. Curious Logic LLC does not receive your card number.
+            Recent purchase history shown in the app is read from the App Store for your Apple ID.
+            After a puzzle, you may share a result image through the system share sheet. That share is started by you. There is no in-app feed, chat, report, or block feature.
+          </p>
+
+          <h4>TestFlight diagnostics</h4>
+          <p>
+            If you install a TestFlight build, Apple may send Curious Logic LLC crash logs, diagnostic reports, and feedback you submit through TestFlight.
+            We use that information to improve the beta.
+          </p>
+
+          <h4>Deleting your data</h4>
+          <p>
+            Guests do not see an in-app delete control. Uninstalling the app removes local progress, boards, and the profile photo from the device.
+          </p>
+          <p>
+            If you signed in with Apple, Player Profile includes a delete control. Confirming it removes the iCloud progress copy, signs you out, resets Blocks, streak, badges, and display name, removes the profile photo, and clears puzzle boards on this device.
+            Sign Out alone leaves local progress on the device.
+            Device or iCloud Backup copies, if any, are managed in iOS Settings.
+            Because Curious Logic LLC holds no CrossNiche player records, there is no server-side profile for us to delete.
+            Purchase history remains with Apple under your Apple ID.
+          </p>
+        </article>
+
         <article id="beta" aria-labelledby="beta-heading">
           <p class="badge">Section 2C · Pre-release &amp; teasers</p>
           <h3 id="beta-heading">Pre-release, beta &amp; teaser applications</h3>
           <p>
-            Applies to <strong>TestFlight</strong> builds, <strong>Google Play Beta</strong> programs (including the current <strong>CrossNiche</strong> beta), website teasers, and featured concept apps showcased on curiouslogicstudio.com.
+            Applies to <strong>TestFlight</strong> builds, <strong>Google Play Beta</strong> programs, website teasers, and featured concept apps showcased on curiouslogicstudio.com. <strong>CrossNiche</strong> is covered separately in Section 2B-2.
           </p>
 
           <h4>Waitlists &amp; launch notices</h4>
@@ -751,10 +843,13 @@
             <strong>Android:</strong> also attempts to delete the Firebase <code>players/{uid}</code> backup document when Google backup is configured; manage Android / Google device backup separately.
           </li>
           <li>
+            <strong>CrossNiche:</strong> Curious Logic LLC holds no CrossNiche player records. Guests can uninstall the app to remove local progress, boards, and the profile photo. If you signed in with Apple, the delete control in Player Profile removes the private iCloud progress copy, signs you out, and clears local progress, boards, display name, and photo (Section 2B-2). Sign Out alone leaves local progress on the device. Backup copies are managed in iOS Settings. Purchase history stays with Apple.
+          </li>
+          <li>
             <strong>Waitlist removal or full account / server-side deletion:</strong> Email
             <a href="mailto:hello@curiouslogicstudio.com?subject=Account%20%26%20Data%20Deletion%20Request">hello@curiouslogicstudio.com</a>
             (or <a href="mailto:support@curiouslogicstudio.com?subject=Account%20%26%20Data%20Deletion%20Request">support@curiouslogicstudio.com</a>)
-            with the subject “Account &amp; Data Deletion Request,” the app or project name (for example Deeds &amp; Districts, CrossNiche, Vaanika, RepPulse, or a teaser waitlist), and any account identifier you used. For RepPulse there is no account identifier; uninstalling the apps removes the local data we can affect. We will process verified requests in line with applicable law and platform requirements.
+            with the subject “Account &amp; Data Deletion Request,” the app or project name (for example Deeds &amp; Districts, CrossNiche, Vaanika, RepPulse, or a teaser waitlist), and any account identifier you used. For RepPulse and CrossNiche there is no developer-held account identifier; uninstalling the app, and for signed-in CrossNiche players the in-app delete control, removes the local and iCloud data we can affect. We will process verified requests in line with applicable law and platform requirements.
           </li>
         </ul>
       </section>
